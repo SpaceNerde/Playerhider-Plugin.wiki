@@ -6,6 +6,8 @@ For documentation on how to Format these messages see [Documentation](https://do
 
 Tags
 ------
+Tags can be implemented to be filled with text like the name of the player executing the command
+
 \<mode\>\
 \<player\>\
 \<friend\>
