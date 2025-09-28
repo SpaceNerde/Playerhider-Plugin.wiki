@@ -6,6 +6,6 @@ For documentation on how to Format these messages see [Documentation](https://do
 
 Tags
 ------
-<mode>
-<player>
-<friend>
+<<mode>>
+<<player>>
+<<friend>>
